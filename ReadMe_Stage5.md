@@ -6,15 +6,6 @@ Fall 2026
 
 ## *Course Project: Stage 5 Report*
 
-### Team Information
-
-| Team Name: ENTER TEAM NAME | | |
-| :---: | :---: | :---: |
-| Student 1: Randy Wu | Student 1: ID | Student 1: Email |
-| Student 2: Name | Student 2: ID | Student 2: Email |
-
-(Delete or add rows to match your team size.)
-
 ---
 
 ## **Section 1: Task Description**
