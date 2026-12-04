@@ -1,0 +1,27 @@
+{
+  "citeseer/seed_42": {
+    "status": "completed",
+    "test_accuracy": 0.671,
+    "macro_f1": 0.6419491030775873
+  },
+  "citeseer/seed_43": {
+    "status": "completed",
+    "test_accuracy": 0.672,
+    "macro_f1": 0.6388857385602235
+  },
+  "citeseer/seed_44": {
+    "status": "completed",
+    "test_accuracy": 0.67,
+    "macro_f1": 0.6418465783718511
+  },
+  "citeseer/seed_45": {
+    "status": "completed",
+    "test_accuracy": 0.712,
+    "macro_f1": 0.6771934371140095
+  },
+  "citeseer/seed_46": {
+    "status": "completed",
+    "test_accuracy": 0.677,
+    "macro_f1": 0.6336118033784283
+  }
+}

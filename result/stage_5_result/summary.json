@@ -1,0 +1,77 @@
+{
+  "cora/seed_42": {
+    "status": "completed",
+    "test_accuracy": 0.8066666666666666,
+    "macro_f1": 0.8057123305383703
+  },
+  "cora/seed_43": {
+    "status": "completed",
+    "test_accuracy": 0.8104761904761905,
+    "macro_f1": 0.8062409526458962
+  },
+  "cora/seed_44": {
+    "status": "completed",
+    "test_accuracy": 0.8076190476190476,
+    "macro_f1": 0.8081118581322737
+  },
+  "cora/seed_45": {
+    "status": "completed",
+    "test_accuracy": 0.8076190476190476,
+    "macro_f1": 0.8081601216781705
+  },
+  "cora/seed_46": {
+    "status": "completed",
+    "test_accuracy": 0.820952380952381,
+    "macro_f1": 0.8213692700942482
+  },
+  "citeseer/seed_42": {
+    "status": "completed",
+    "test_accuracy": 0.6483333333333333,
+    "macro_f1": 0.6389588563978765
+  },
+  "citeseer/seed_43": {
+    "status": "completed",
+    "test_accuracy": 0.6266666666666667,
+    "macro_f1": 0.6171876345114962
+  },
+  "citeseer/seed_44": {
+    "status": "completed",
+    "test_accuracy": 0.65,
+    "macro_f1": 0.6473659480188251
+  },
+  "citeseer/seed_45": {
+    "status": "completed",
+    "test_accuracy": 0.655,
+    "macro_f1": 0.6433425418766769
+  },
+  "citeseer/seed_46": {
+    "status": "completed",
+    "test_accuracy": 0.66,
+    "macro_f1": 0.6512387813265161
+  },
+  "pubmed/seed_42": {
+    "status": "completed",
+    "test_accuracy": 0.7516666666666667,
+    "macro_f1": 0.7492188015363576
+  },
+  "pubmed/seed_43": {
+    "status": "completed",
+    "test_accuracy": 0.7833333333333333,
+    "macro_f1": 0.7825753249112134
+  },
+  "pubmed/seed_44": {
+    "status": "completed",
+    "test_accuracy": 0.7516666666666667,
+    "macro_f1": 0.740957321422291
+  },
+  "pubmed/seed_45": {
+    "status": "completed",
+    "test_accuracy": 0.7633333333333333,
+    "macro_f1": 0.7618111909090306
+  },
+  "pubmed/seed_46": {
+    "status": "completed",
+    "test_accuracy": 0.84,
+    "macro_f1": 0.8398824212111725
+  }
+}

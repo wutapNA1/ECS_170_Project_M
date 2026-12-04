@@ -1,0 +1,85 @@
+{
+  "cora": {
+    "name": "cora",
+    "n": 2708,
+    "n_features": 1433,
+    "classes": [
+      "Case_Based",
+      "Genetic_Algorithms",
+      "Neural_Networks",
+      "Probabilistic_Methods",
+      "Reinforcement_Learning",
+      "Rule_Learning",
+      "Theory"
+    ],
+    "class_counts": [
+      298,
+      418,
+      818,
+      426,
+      217,
+      180,
+      351
+    ],
+    "link_lines": 5429,
+    "unknown_links": 0,
+    "self_loops": 0,
+    "undirected_edges": 5278,
+    "isolated": 0,
+    "mean_degree": 3.8980797636632203,
+    "edge_homophily": 0.8099658961727927,
+    "zero_feature_nodes": 0
+  },
+  "citeseer": {
+    "name": "citeseer",
+    "n": 3312,
+    "n_features": 3703,
+    "classes": [
+      "AI",
+      "Agents",
+      "DB",
+      "HCI",
+      "IR",
+      "ML"
+    ],
+    "class_counts": [
+      249,
+      596,
+      701,
+      508,
+      668,
+      590
+    ],
+    "link_lines": 4715,
+    "unknown_links": 0,
+    "self_loops": 124,
+    "undirected_edges": 4536,
+    "isolated": 48,
+    "mean_degree": 2.739130434782609,
+    "edge_homophily": 0.7376543209876543,
+    "zero_feature_nodes": 0
+  },
+  "pubmed": {
+    "name": "pubmed",
+    "n": 19717,
+    "n_features": 500,
+    "classes": [
+      "0",
+      "1",
+      "2"
+    ],
+    "class_counts": [
+      4103,
+      7739,
+      7875
+    ],
+    "link_lines": 44324,
+    "unknown_links": 0,
+    "self_loops": 0,
+    "undirected_edges": 44324,
+    "isolated": 0,
+    "mean_degree": 4.496018664096972,
+    "edge_homophily": 0.8023869686851367,
+    "zero_feature_nodes": 0
+  }
+}

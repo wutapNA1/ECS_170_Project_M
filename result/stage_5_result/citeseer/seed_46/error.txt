@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/script/stage_5_script/run_GCN.py", line 96, in run_one
+    trainer.fit(resume=True)
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/local_code/stage_5_code/GCN_Trainer.py", line 102, in fit
+    start = self._try_resume() if resume else 0
+            ^^^^^^^^^^^^^^^^^^
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/local_code/stage_5_code/GCN_Trainer.py", line 84, in _try_resume
+    self.model.load_state_dict(ck['model'])
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 2647, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for GCN:
+	Missing key(s) in state_dict: "layers.0.weight", "layers.0.bias", "layers.1.weight", "layers.1.bias". 
+	Unexpected key(s) in state_dict: "gc1.weight", "gc1.bias", "gc2.weight", "gc2.bias". 

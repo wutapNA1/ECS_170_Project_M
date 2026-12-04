@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/script/stage_5_script/run_GCN.py", line 82, in run_one
+    data = loader.load()
+           ^^^^^^^^^^^^^
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/local_code/stage_5_code/Dataset_Loader_Node_Classification.py", line 93, in load
+    idx_features_labels = np.genfromtxt("{}/node".format(self.dataset_source_folder_path), dtype=np.dtype(str))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/.venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 2261, in genfromtxt
+    values = split_line(line)
+             ^^^^^^^^^^^^^^^^
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/.venv/lib/python3.12/site-packages/numpy/lib/_iotools.py", line 226, in __call__
+    return self._handyman(_decode_line(line, self.encoding))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/.venv/lib/python3.12/site-packages/numpy/lib/_iotools.py", line 205, in _delimited_splitter
+    return line.split(self.delimiter)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

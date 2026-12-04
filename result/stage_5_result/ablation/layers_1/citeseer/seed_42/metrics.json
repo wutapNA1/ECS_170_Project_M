@@ -1,0 +1,61 @@
+{
+  "test_accuracy": 0.6475,
+  "epochs_trained": 200,
+  "macro_f1": 0.635761431943542,
+  "per_class": {
+    "0": {
+      "precision": 0.5363636363636364,
+      "recall": 0.295,
+      "f1-score": 0.38064516129032255,
+      "support": 200.0
+    },
+    "1": {
+      "precision": 0.6515837104072398,
+      "recall": 0.72,
+      "f1-score": 0.684085510688836,
+      "support": 200.0
+    },
+    "2": {
+      "precision": 0.6317991631799164,
+      "recall": 0.755,
+      "f1-score": 0.6879271070615034,
+      "support": 200.0
+    },
+    "3": {
+      "precision": 0.743455497382199,
+      "recall": 0.71,
+      "f1-score": 0.7263427109974424,
+      "support": 200.0
+    },
+    "4": {
+      "precision": 0.6652542372881356,
+      "recall": 0.785,
+      "f1-score": 0.7201834862385321,
+      "support": 200.0
+    },
+    "5": {
+      "precision": 0.6108374384236454,
+      "recall": 0.62,
+      "f1-score": 0.6153846153846154,
+      "support": 200.0
+    },
+    "accuracy": 0.6475,
+    "macro avg": {
+      "precision": 0.6398822805074621,
+      "recall": 0.6475000000000001,
+      "f1-score": 0.635761431943542,
+      "support": 1200.0
+    },
+    "weighted avg": {
+      "precision": 0.6398822805074621,
+      "recall": 0.6475,
+      "f1-score": 0.6357614319435421,
+      "support": 1200.0
+    }
+  },
+  "config": {
+    "hidden": 16,
+    "layers": 1,
+    "dropout": 0.5
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "finished": 1796119090.928768,
+  "config": {
+    "hidden": 16,
+    "layers": 2,
+    "dropout": 0.0
+  }
+}

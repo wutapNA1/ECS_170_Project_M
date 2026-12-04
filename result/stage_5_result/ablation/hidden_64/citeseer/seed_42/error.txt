@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/script/stage_5_script/GCN_ablation.py", line 114, in run_one
+    data = loader.load()
+           ^^^^^^^^^^^^^
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/local_code/stage_5_code/Dataset_Loader_Node_Classification.py", line 79, in load
+    idx_features_labels = np.genfromtxt("{}/node".format(self.dataset_source_folder_path), dtype=np.dtype(str))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/.venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 2340, in genfromtxt
+    zip(*[[conv._loose_call(_r) for _r in map(itemgetter(i), rows)]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/.venv/lib/python3.12/site-packages/numpy/lib/_iotools.py", line 674, in _loose_call
+    return self.func(value)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/.venv/lib/python3.12/site-packages/numpy/_utils/_conversions.py", line 12, in asunicode
+    return str(s)
+           ^^^^^^
+KeyboardInterrupt

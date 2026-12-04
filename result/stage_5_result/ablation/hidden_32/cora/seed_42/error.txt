@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/randywu/PycharmProjects/ECS_170_Project_M/script/stage_5_script/GCN_ablation.py", line 118, in run_one
+    model = GCN(n_in, cfg['hidden'], n_cls, cfg['dropout'], n_layers=cfg['layers'])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: GCN.__init__() got an unexpected keyword argument 'n_layers'

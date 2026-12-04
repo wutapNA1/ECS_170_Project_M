@@ -21,3 +21,17 @@ Stage_2_Report.docx
 # ---- local copies of the data sets (download them separately, see README) ---
 data/stage_2_data/
 data/*.csv
+data/stage_3_data/
+.venv/
+.idea/
+__pycache__/
+.Rhistory
+/results/
+script/stage_5_script/results/
+script/stage_5_script/readme.html
+script/stage_4_script/result/
+result/**/checkpoint.pt
+result/**/final_model.pt
+result/**/embeddings.npy
+result/**/log.jsonl
+result/**/faulthandler.log
