@@ -96,9 +96,6 @@ $$F1_c = \frac{2\,\text{Precision}_c\,\text{Recall}_c}{\text{Precision}_c + \tex
 Precision, recall, and F1 are **macro-averaged** over the $C$ classes. Because every class has the same number of test nodes, macro recall is mathematically equal to accuracy. Results are reported as mean $\pm$ sample standard deviation ($n-1$ in the denominator) over the 5 seeds.
 
 ### **3.4 Source Code**
-
-Code link: **ENTER GITHUB LINK HERE**
-
 | File | Purpose |
 | :--- | :--- |
 | `local_code/stage_5_code/Dataset_Loader_Node_Classification.py` | Loads the data, builds $\hat{A}$, creates the class-balanced split |
